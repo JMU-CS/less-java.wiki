@@ -3,26 +3,29 @@ Welcome to the less-java wiki!
 TODO list:
 
 * all: testsuite
-  * test harness for invalid programs (10/3)
-  * test harness to detect crashes and hangs (10/3)
+  * test harness for invalid programs (10/24)
+  * test harness to detect crashes and hangs (10/24)
   * test harness for Java output
-  * test harness for compiled program output
-* analysis: work on universal type inference
-  * fix non-halting problem (10/3)
-  * instantiate universal types at function calls (10/3)
-* analysis: reimplement Decaf features
+  * test harness for compiled program output (10/17)
+* major feature: debug type inference
+  * fix non-halting problem (10/24)
+  * instantiate universal types at function calls (10/24)
+* major feature: unit tests (10/17)
+* feature: reimplement Decaf features
   * duplicate symbols
   * return/break locations
   * expression types
   * function parameters
-* feature: scanner-based input
+* feature: scanner-based input (10/17)
 * feature: runtime exception handler
-* feature: vim highlighting! :)
+
 
 DONE:
 
+* feature: vim highlighting! (10/10)
+* major feature: universal type inference (10/10)
 * parser: let function names contain digits (9/26)
-* **parser: add comments (9/26)**
+* parser: add comments (9/26)
   * add type annotations to all `type-inference.lj` functions (9/26)
 * parser: fix operator precedence (9/19)
 * codegen: print to stdout (9/19)
