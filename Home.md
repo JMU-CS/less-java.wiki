@@ -18,6 +18,8 @@ TODO list:
 * feature: scanner-based input (10/31)
 * feature: runtime exception handler
 * refactoring: `Program -> ( Func | Stmt | Test ) *` (10/24)
+* design: data types
+* design: collections
 
 
 DONE:
