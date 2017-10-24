@@ -18,8 +18,8 @@ TODO list:
   * function parameters
 * feature: scanner-based input (10/31)
 * feature: runtime exception handler
-* design: data types
-* design: collections
+* design: data types (int, float, string)
+* design: collections (list, set, map)
 
 
 DONE:
