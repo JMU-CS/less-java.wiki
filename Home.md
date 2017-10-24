@@ -7,6 +7,7 @@ TODO list:
   * test harness to detect crashes and hangs
   * test harness for Java output
   * add more tests! (10/31)
+  * reformat output from JUnit
 * major feature: debug type inference
   * fix non-halting problem (10/31)
   * instantiate universal types at function calls (10/31)
