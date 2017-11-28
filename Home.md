@@ -2,6 +2,16 @@ Welcome to the less-java wiki!
 
 TODO list:
 
+* ready for competitive programming session
+  * problems
+    * hello world
+    * find largest number
+    * oddgnome
+    * 3n+1
+  * bugs
+    * fix function-local variable declarations (12/5)
+    * fix variable scoping issue (12/5)
+
 * all: testsuite
   * test harness for invalid programs
   * test harness to detect crashes and hangs
