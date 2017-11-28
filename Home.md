@@ -3,6 +3,7 @@ Welcome to the less-java wiki!
 TODO list:
 
 * ready for competitive programming session
+  * quick-and-easy deployment
   * problems
     * hello world
     * find largest number
