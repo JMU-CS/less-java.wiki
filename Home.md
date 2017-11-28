@@ -3,16 +3,12 @@ Welcome to the less-java wiki!
 TODO list:
 
 * all: testsuite
-  * test harness for invalid programs (11/20)
+  * test harness for invalid programs
   * test harness to detect crashes and hangs
   * test harness for Java output
-  * add more tests! (11/20)
+  * add more tests!
   * reformat output from JUnit
-* feature: scanner-based input (11/20)
-* major feature: debug type inference
-  * fix non-halting problem (11/20)
-  * instantiate universal types at function calls (11/20)
-* feature: reimplement Decaf static analysis (11/28)
+* feature: reimplement Decaf static analysis
   * duplicate symbols
   * return/break locations
   * expression types
@@ -24,6 +20,10 @@ TODO list:
 
 DONE:
 
+* major feature: debug type inference
+  * fix non-halting problem (11/28)
+  * instantiate universal types at function calls (11/28)
+* feature: scanner-based input (11/28)
 * refactoring: `Program -> ( Func | Stmt | Test ) *` (10/24)
 * major feature: unit tests (10/17)
   * test harness for compiled program output (10/17)
