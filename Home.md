@@ -2,16 +2,16 @@ Welcome to the less-java wiki!
 
 TODO list:
 
-* ready for competitive programming session
-  * quick-and-easy deployment
-  * problems
-    * hello world
-    * find largest number
-    * oddgnome
-    * 3n+1
-  * bugs
-    * fix function-local variable declarations (12/5)
-    * fix variable scoping issue (12/5)
+* fix variable scoping issue (1/8)
+* feature: native data types (1/8)
+  * int (Integer)
+  * bool (Boolean)
+  * real (Double)
+  * string (String)
+* feature: collections (1/8)
+  * list '[]' (ArrayDeque): enqueue/dequeue, push/pop, insert/remove/get/set, size
+  * set '{}' (HashSet): add/remove/contains, (union/intersection/difference?), size
+  * map '<>' (HashMap): put/get/remove, getKeys/containsKey, size
 
 * all: testsuite
   * test harness for invalid programs
@@ -24,13 +24,21 @@ TODO list:
   * return/break locations
   * expression types
   * function parameters
+  * report line numbers
 * feature: runtime exception handler
-* design: data types (int, float, string)
-* design: collections (list, set, map)
 
 
 DONE:
 
+* design: collections (12/12)
+* ready for competitive programming session (12/8)
+  * quick-and-easy deployment
+  * problems
+    * hello world
+    * find largest number
+    * oddgnome
+    * 3n+1
+* fix function-local variable declarations (12/5)
 * major feature: debug type inference
   * fix non-halting problem (11/28)
   * instantiate universal types at function calls (11/28)
