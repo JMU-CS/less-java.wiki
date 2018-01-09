@@ -2,17 +2,33 @@ Welcome to the less-java wiki!
 
 TODO list:
 
-* fix variable scoping issue (1/8)
-* feature: native data types (1/8)
-  * int (Integer)
-  * bool (Boolean)
-  * real (Double)
-  * string (String)
-* feature: collections (1/8)
-  * list '[]' (ArrayDeque): enqueue/dequeue, push/pop, insert/remove/get/set, size
-  * set '{}' (HashSet): add/remove/contains, (union/intersection/difference?), size
-  * map '<>' (HashMap): put/get/remove, getKeys/containsKey, size
+* major language feature: no procedural code at global scope (1/16)
+  * enforce existence of main()
+  * add 'global' keyword for static variables
+  * fix unit tests sequencing issue
+  * fix variable scoping issue
+* feature: add inferred type output flag (1/16)
+* fix: floating point equality should be exact (1/16)
+* feature: list '[]' (ArrayList) (1/16)
+  * list : `() -> 'a list`
+  * add/push/enqueue : `'a list -> 'a -> ()`
+  * remove : `'a list -> 'a -> 'a`
+  * pop/dequeue : `'a list -> 'a`
+  * insert : `'a list -> int -> 'a -> ()`
+  * removeAt: `'a list -> int -> ()`
+  * get : `'a list -> int -> 'a`
+  * set : `'a list -> int -> 'a -> ()`
+  * size : `'a list -> int`
+* design: OOP
+  * short example code (1/16)
+* writing
+  * create Overleaf document and add Lam (1/16)
 
+* feature: set '{}' (HashSet): add/remove/contains, (union/intersection/difference?), size
+  * set : `() -> 'a set`
+* feature: map '<>' (HashMap): put/get/remove, getKeys/containsKey, size
+  * map : `() -> ('a,'b) map`
+  * getKeys : `('a,'b) map -> 'a set`
 * all: testsuite
   * test harness for invalid programs
   * test harness to detect crashes and hangs
@@ -30,6 +46,11 @@ TODO list:
 
 DONE:
 
+* feature: native data types (1/9)
+  * int (Integer)
+  * bool (Boolean)
+  * real (Double)
+  * string (String)
 * design: collections (12/12)
 * ready for competitive programming session (12/8)
   * quick-and-easy deployment
