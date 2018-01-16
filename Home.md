@@ -2,14 +2,13 @@ Welcome to the less-java wiki!
 
 TODO list:
 
-* major language feature: no procedural code at global scope (1/16)
-  * enforce existence of main()
-  * add 'global' keyword for static variables
-  * fix unit tests sequencing issue
+* major language feature: no procedural code at global scope (1/23)
+  * add 'global' variables initialized to constants
   * fix variable scoping issue
-* feature: add inferred type output flag (1/16)
-* fix: floating point equality should be exact (1/16)
-* feature: list '[]' (ArrayList) (1/16)
+  * disallow no-main case
+* feature: add inferred type output flag (1/23)
+* fix: floating point equality should be exact (1/23)
+* feature: list '[]' (ArrayList) (1/23)
   * list : `() -> 'a list`
   * add/push/enqueue : `'a list -> 'a -> ()`
   * remove : `'a list -> 'a -> 'a`
@@ -20,9 +19,10 @@ TODO list:
   * set : `'a list -> int -> 'a -> ()`
   * size : `'a list -> int`
 * design: OOP
-  * short example code (1/16)
+  * re-read EAC on objects
+  * short example code (1/23)
 * writing
-  * create Overleaf document and add Lam (1/16)
+  * create Overleaf document and add Lam (1/23)
 
 * feature: set '{}' (HashSet): add/remove/contains, (union/intersection/difference?), size
   * set : `() -> 'a set`
@@ -46,6 +46,8 @@ TODO list:
 
 DONE:
 
+* major language feature: no procedural code at global scope
+  * enforce existence of main (1/16)
 * feature: native data types (1/9)
   * int (Integer)
   * bool (Boolean)
