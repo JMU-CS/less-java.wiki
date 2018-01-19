@@ -1,6 +1,7 @@
 Welcome to the less-java wiki!
 
 TODO list:
+* fix negative numbers/unary operators (unop.lj example)
 
 * major language feature: no procedural code at global scope (1/23)
   * add 'global' variables initialized to constants
