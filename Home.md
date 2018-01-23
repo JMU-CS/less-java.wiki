@@ -1,15 +1,15 @@
 Welcome to the less-java wiki!
 
 TODO list:
-* fix negative numbers/unary operators (unop.lj example)
 
-* major language feature: no procedural code at global scope (1/23)
-  * add 'global' variables initialized to constants
-  * fix variable scoping issue
-  * disallow no-main case
-* feature: add inferred type output flag (1/23)
-* fix: floating point equality should be exact (1/23)
-* feature: list '[]' (ArrayList) (1/23)
+* writing
+  * outline (1/30)
+
+* fix negative numbers/unary operators (unop.lj example) (1/30)
+* feature: add inferred type output flag (1/30)
+* feature: report errors for type unification failures (1/30)
+
+* feature: list '[]' (ArrayList) (1/30)
   * list : `() -> 'a list`
   * add/push/enqueue : `'a list -> 'a -> ()`
   * remove : `'a list -> 'a -> 'a`
@@ -19,17 +19,20 @@ TODO list:
   * get : `'a list -> int -> 'a`
   * set : `'a list -> int -> 'a -> ()`
   * size : `'a list -> int`
-* design: OOP
-  * re-read EAC on objects
-  * short example code (1/23)
-* writing
-  * create Overleaf document and add Lam (1/23)
-
-* feature: set '{}' (HashSet): add/remove/contains, (union/intersection/difference?), size
+* feature: set '{}' (HashSet): add/remove/contains, (union/intersection/difference?), size (1/30)
   * set : `() -> 'a set`
-* feature: map '<>' (HashMap): put/get/remove, getKeys/containsKey, size
+* feature: map '<>' (HashMap): put/get/remove, getKeys/containsKey, size (1/30)
   * map : `() -> ('a,'b) map`
   * getKeys : `('a,'b) map -> 'a set`
+
+* major feature: OOP (2/6)
+  * re-read EAC on objects
+  * class definitions
+  * member variables
+  * member methods
+  * constructors
+  * "this" references
+
 * all: testsuite
   * test harness for invalid programs
   * test harness to detect crashes and hangs
@@ -47,6 +50,14 @@ TODO list:
 
 DONE:
 
+* writing
+  * create Overleaf document and add Lam (1/23)
+* design: OOP (1/23)
+  * short example code
+* major language feature: no procedural code at global scope (1/23)
+  * add 'global' variables initialized to constants
+  * fix variable scoping issue
+* fix: floating point equality should be exact (1/23)
 * major language feature: no procedural code at global scope
   * enforce existence of main (1/16)
 * feature: native data types (1/9)
