@@ -2,12 +2,36 @@ Welcome to the less-java wiki!
 
 TODO list:
 
-* writing
-  * outline (1/30)
+* writing (weekly)
+  * first draft (2/16)
+  * second draft (3/2)
+  * third draft (3/23)
+  * final draft (4/3)
 
-* fix negative numbers/unary operators (unop.lj example) (1/30)
-* feature: add inferred type output flag (1/30)
-* feature: report errors for type unification failures (1/30)
+* feature: add inferred type output flag (2/6)
+* feature: report errors for type unification failures (2/6)
+
+* major feature: OOP
+  * re-read EAC on objects
+  * correct parsing (2/6)
+  * class definitions, member attributes, and instances
+  * member methods and constructors
+  * "this" references and inheritance
+* all: testsuite
+  * external testing framework for invalid programs, crashes, hangs, regressions
+  * internal testing framework for language correctness (2/6)
+  * reformat output from JUnit
+
+* feature: reimplement Decaf static analysis
+  * duplicate symbols
+  * return/break locations
+  * expression types
+  * function parameters
+  * report line numbers
+* feature: runtime exception handler
+
+
+DONE:
 
 * feature: list '[]' (ArrayList) (1/30)
   * list : `() -> 'a list`
@@ -24,34 +48,10 @@ TODO list:
 * feature: map '<>' (HashMap): put/get/remove, getKeys/containsKey, size (1/30)
   * map : `() -> ('a,'b) map`
   * getKeys : `('a,'b) map -> 'a set`
-
-* major feature: OOP (2/6)
-  * re-read EAC on objects
-  * class definitions
-  * member variables
-  * member methods
-  * constructors
-  * "this" references
-
-* all: testsuite
-  * test harness for invalid programs
-  * test harness to detect crashes and hangs
-  * test harness for Java output
-  * add more tests!
-  * reformat output from JUnit
-* feature: reimplement Decaf static analysis
-  * duplicate symbols
-  * return/break locations
-  * expression types
-  * function parameters
-  * report line numbers
-* feature: runtime exception handler
-
-
-DONE:
-
+* fix negative numbers/unary operators (unop.lj example) (1/30)
 * writing
   * create Overleaf document and add Lam (1/23)
+  * write outline (1/30)
 * design: OOP (1/23)
   * short example code
 * major language feature: no procedural code at global scope (1/23)
