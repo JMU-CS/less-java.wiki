@@ -8,18 +8,18 @@ TODO list:
   * third draft (3/23)
   * final draft (4/3)
 
-* feature: add inferred type output flag (2/6)
-* feature: report errors for type unification failures (2/6)
+* feature: add inferred type output flag (2/13)
+* feature: report errors for type unification failures (2/13)
 
 * major feature: OOP
   * re-read EAC on objects
-  * correct parsing (2/6)
+  * correct parsing (2/13)
   * class definitions, member attributes, and instances
   * member methods and constructors
   * "this" references and inheritance
 * all: testsuite
   * external testing framework for invalid programs, crashes, hangs, regressions
-  * internal testing framework for language correctness (2/6)
+  * internal testing framework for language correctness (2/13)
   * reformat output from JUnit
 
 * feature: reimplement Decaf static analysis
