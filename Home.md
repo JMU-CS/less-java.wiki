@@ -3,23 +3,22 @@ Welcome to the less-java wiki!
 TODO list:
 
 * writing (weekly)
-  * first draft (2/16)
-  * second draft (3/2)
-  * third draft (3/23)
+  * first draft (3/2)
+  * first draft to committee (3/12)
+  * second draft (3/23)
   * final draft (4/3)
 
-* feature: add inferred type output flag (2/13)
-* feature: report errors for type unification failures (2/13)
+* feature: add inferred type output flag (2/20)
+* feature: report errors for type unification failures (2/20)
 
 * major feature: OOP
   * re-read EAC on objects
-  * correct parsing (2/13)
-  * class definitions, member attributes, and instances
+  * class definitions, member attributes, and instances (2/20)
   * member methods and constructors
   * "this" references and inheritance
 * all: testsuite
   * external testing framework for invalid programs, crashes, hangs, regressions
-  * internal testing framework for language correctness (2/13)
+  * internal testing framework for language correctness (2/20)
   * reformat output from JUnit
 
 * feature: reimplement Decaf static analysis
@@ -33,6 +32,9 @@ TODO list:
 
 DONE:
 
+* feature: OOP
+  * short example code (1/23)
+  * correct parsing (2/13)
 * feature: list '[]' (ArrayList) (1/30)
   * list : `() -> 'a list`
   * add/push/enqueue : `'a list -> 'a -> ()`
@@ -52,8 +54,6 @@ DONE:
 * writing
   * create Overleaf document and add Lam (1/23)
   * write outline (1/30)
-* design: OOP (1/23)
-  * short example code
 * major language feature: no procedural code at global scope (1/23)
   * add 'global' variables initialized to constants
   * fix variable scoping issue
