@@ -3,38 +3,39 @@ Welcome to the less-java wiki!
 TODO list:
 
 * writing (weekly)
-  * first draft (3/2)
-  * first draft to committee (3/12)
-  * second draft (3/23)
+  * draft to committee (3/20)
+  * comments from committee (3/27)
   * final draft (4/3)
-
-* feature: add inferred type output flag (2/20)
-* feature: report errors for type unification failures (2/20)
+  * due (4/10)
 
 * major feature: OOP
-  * re-read EAC on objects
-  * class definitions, member attributes, and instances (2/20)
-  * member methods and constructors
-  * "this" references and inheritance
-* all: testsuite
+  * passing objects as parameters
+* all: testsuite (3/27)
   * external testing framework for invalid programs, crashes, hangs, regressions
-  * internal testing framework for language correctness (2/20)
+  * internal testing framework for language correctness
   * reformat output from JUnit
 
-* feature: reimplement Decaf static analysis
+* future work: reimplement Decaf static analysis
   * duplicate symbols
   * return/break locations
   * expression types
   * function parameters
   * report line numbers
-* feature: runtime exception handler
-
+  * type unification failures
+* future work: runtime exception handler
+* future work: add inferred type output flag
 
 DONE:
 
+* writing
+  * first draft (3/13)
 * feature: OOP
   * short example code (1/23)
   * correct parsing (2/13)
+  * re-read EAC on objects (3/13)
+  * class definitions, member attributes, and instances (3/13)
+  * member methods and constructors (3/13)
+  * "this" references and inheritance (3/13)
 * feature: list '[]' (ArrayList) (1/30)
   * list : `() -> 'a list`
   * add/push/enqueue : `'a list -> 'a -> ()`
