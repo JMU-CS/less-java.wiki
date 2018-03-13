@@ -15,6 +15,8 @@ TODO list:
   * internal testing framework for language correctness
   * reformat output from JUnit
 
+* documentation for future students
+
 * future work: reimplement Decaf static analysis
   * duplicate symbols
   * return/break locations
