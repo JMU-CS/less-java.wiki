@@ -3,9 +3,8 @@ Welcome to the less-java wiki!
 TODO list:
 
 * writing (weekly)
-  * draft to committee (3/20)
   * comments from committee (3/27)
-  * final draft (4/3)
+  * final draft (4/3) ([formatting guidelines](http://www.jmu.edu/honors/handbook/basic-guidelines.shtml#formatting))
   * due (4/10)
 
 * major feature: OOP
@@ -31,6 +30,7 @@ DONE:
 
 * writing
   * first draft (3/13)
+  * draft to committee (3/20)
 * feature: OOP
   * short example code (1/23)
   * correct parsing (2/13)
