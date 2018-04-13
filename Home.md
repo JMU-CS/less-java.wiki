@@ -2,11 +2,6 @@ Welcome to the less-java wiki!
 
 TODO list:
 
-* writing (weekly)
-  * comments from committee (3/27)
-  * final draft (4/3) ([formatting guidelines](http://www.jmu.edu/honors/handbook/basic-guidelines.shtml#formatting))
-  * due (4/10)
-
 * major feature: OOP
   * passing objects as parameters
 * all: testsuite (3/27)
@@ -25,12 +20,16 @@ TODO list:
   * type unification failures
 * future work: runtime exception handler
 * future work: add inferred type output flag
+* future work: easy installation and one-command build system
 
 DONE:
 
 * writing
   * first draft (3/13)
   * draft to committee (3/20)
+  * comments from committee (3/27)
+  * final draft (4/3) ([formatting guidelines](http://www.jmu.edu/honors/handbook/basic-guidelines.shtml#formatting))
+  * due (4/10)
 * feature: OOP
   * short example code (1/23)
   * correct parsing (2/13)
