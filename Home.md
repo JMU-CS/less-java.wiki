@@ -3,7 +3,7 @@ Welcome to the less-java wiki!
 TODO list:
 
 * major feature: OOP
-  * passing objects as parameters
+  * passing objects as parameters (fix type inference issues)
 * all: testsuite (3/27)
   * external testing framework for invalid programs, crashes, hangs, regressions
   * internal testing framework for language correctness
