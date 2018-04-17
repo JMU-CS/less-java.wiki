@@ -1,26 +1,4 @@
-Welcome to the less-java wiki!
-
-TODO list:
-
-* major feature: OOP
-  * passing objects as parameters (fix type inference issues)
-* all: testsuite (3/27)
-  * external testing framework for invalid programs, crashes, hangs, regressions
-  * internal testing framework for language correctness
-  * reformat output from JUnit
-
-* documentation for future students
-
-* future work: reimplement Decaf static analysis
-  * duplicate symbols
-  * return/break locations
-  * expression types
-  * function parameters
-  * report line numbers
-  * type unification failures
-* future work: runtime exception handler
-* future work: add inferred type output flag
-* future work: easy installation and one-command build system
+Welcome to the less-java wiki! This page was used to track progress during the 2017-2018 academic year while the primary author completed his honors thesis work. It is no longer maintained. Please see the [official repo](https://github.com/Zamua/less-java) and the [issue list](https://github.com/Zamua/less-java/issues) for current information.
 
 DONE:
 
@@ -90,3 +68,23 @@ DONE:
   * add type annotations to all `type-inference.lj` functions (9/26)
 * parser: fix operator precedence (9/19)
 * codegen: print to stdout (9/19)
+
+OFFICIAL FUTURE WORK:
+
+* major feature: OOP
+  * passing objects as parameters (fix type inference issues) [#18](https://github.com/Zamua/less-java/issues/18)
+* all: testsuite (3/27)
+  * external testing framework for invalid programs, crashes, hangs, regressions [#19](https://github.com/Zamua/less-java/issues/19)
+  * internal testing framework for language correctness [#19](https://github.com/Zamua/less-java/issues/19)
+  * reformat output from JUnit (will be fixed by [#12](https://github.com/Zamua/less-java/issues/12))
+* documentation for future students [#20](https://github.com/Zamua/less-java/issues/20)
+* future work: reimplement Decaf static analysis [#11](https://github.com/Zamua/less-java/issues/11)
+  * duplicate symbols
+  * return/break locations
+  * expression types
+  * function parameters
+  * report line numbers
+  * type unification failures
+* future work: runtime exception handler [#21](https://github.com/Zamua/less-java/issues/21)
+* future work: add inferred type output flag [#22](https://github.com/Zamua/less-java/issues/22)
+* future work: easy installation and one-command build system [#23](https://github.com/Zamua/less-java/issues/23)
