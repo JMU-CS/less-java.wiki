@@ -9,9 +9,9 @@ Here is a basic **hello world** program:
 
 ***
 ```java
-main() {
-    println(“Hello, World”);
-}
+    main() {
+        println(“Hello, World”);
+    }
 ```
 
 ***
@@ -60,6 +60,15 @@ Notice a few things in this code snippet that differ from Java:
     print("no newline")
 ```
 * Notice that printing to standard out is basically the same as Java, except the "System.out" is omitted in all cases for simplification
+
+### Reading from standard in
+
+```
+    main() {
+        i = readInt()
+        s = readLine()
+    }
+```
 
 
 ### For Loops
@@ -132,3 +141,16 @@ Below is a list of all operations included in the List, Set, and Map collections
 * remove
 * contains
 * size
+
+
+## Testing
+
+In Less-Java, unit testing is very easy. Instead of creating a new test file/driver, one can just test their code following any method or class. Here is an example:
+
+```
+    add(a, b) { 
+        return a + b
+    }
+
+    test add(1, 2) == 3
+```
