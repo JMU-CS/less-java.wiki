@@ -1,10 +1,12 @@
 # Tasks
 
-## Current
+## Current/Upcoming
 
-* Write some testing examples for type checking (Hines, 20 tests due Sep 27)
-* Review 3-4 articles or papers on OOP type inference (Lam, due Sep 27)
-* Start implementing LJStaticAnalysis
+* Write some testing examples for type checking (Hines, 20 tests due Sep 27, contribution to [test suite](https://github.com/JMU-CS/less-java/issues/19) and [static analysis](https://github.com/JMU-CS/less-java/issues/11))
+* Review 3-4 articles or papers on OOP type inference (Lam, due Sep 27, contribution to [OOP](https://github.com/JMU-CS/less-java/issues/18))
+* Start implementing LJStaticAnalysis (contribution to [static analysis](https://github.com/JMU-CS/less-java/issues/11))
+* Investigate remaining [test case failures](https://github.com/JMU-CS/less-java/issues/51)
+* [Expose type unification intermediate results](https://github.com/JMU-CS/less-java/issues/22)
 
 ## Completed
 
