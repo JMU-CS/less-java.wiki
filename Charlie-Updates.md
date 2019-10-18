@@ -2,9 +2,7 @@
 
 ## Current/Upcoming
 
-* Write 2-3 paragraphs about each source for paper (Hines, 2 more papers due Oct 18)
-* [Expose type unification intermediate results](https://github.com/JMU-CS/less-java/issues/22) (due in repo Oct 18)
-* Start implementing LJStaticAnalysis (contribution to [static analysis](https://github.com/JMU-CS/less-java/issues/11), more progress Oct 18, done Oct 25)
+* Start implementing LJStaticAnalysis (contribution to [static analysis](https://github.com/JMU-CS/less-java/issues/11), done Oct 25)
 
 ## Completed
 
@@ -13,6 +11,8 @@
 * Review 3-4 articles or papers on OOP type inference (contribution to [OOP](https://github.com/JMU-CS/less-java/issues/18))
 * Write more testing examples for type checking (Hines, 20 tests due Oct 4, contribution to [test suite](https://github.com/JMU-CS/less-java/issues/19) and [static analysis](https://github.com/JMU-CS/less-java/issues/11))
 * Investigate remaining [test case failures](https://github.com/JMU-CS/less-java/issues/51) (Hines, due Oct 4)
+* Write 2-3 paragraphs about each source for paper (Hines, 2 more papers due Oct 18)
+* [Expose type unification intermediate results](https://github.com/JMU-CS/less-java/issues/22) (due in repo Oct 18)
 
 # Sources
 
