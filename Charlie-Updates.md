@@ -2,7 +2,7 @@
 
 ## Current/Upcoming
 
-
+* Start experimental implementation of OO type inference (Nov 1)
 
 ## Completed
 
