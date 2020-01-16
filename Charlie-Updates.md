@@ -2,7 +2,11 @@
 
 ## Current/Upcoming
 
-* Start experimental implementation of OO type inference (Nov 1)
+* Create a list of any outstanding TODO items for software deliverable (Jan 23)
+* Finish static analysis for method calls
+* Write draft outline and clean/expand draft of related work
+* Finish first draft of document by mid-February
+* Consider revising thesis into a CCSC paper
 
 ## Completed
 
@@ -14,6 +18,7 @@
 * Write 2-3 paragraphs about each source for paper (Hines, 2 more papers due Oct 18)
 * [Expose type unification intermediate results](https://github.com/JMU-CS/less-java/issues/22) (due in repo Oct 18)
 * Start implementing LJStaticAnalysis (contribution to [static analysis](https://github.com/JMU-CS/less-java/issues/11), done Oct 25)
+* Start experimental implementation of OO type inference (Nov 1)
 
 # Sources
 
