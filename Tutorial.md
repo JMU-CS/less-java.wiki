@@ -10,7 +10,7 @@ Here is a basic **hello world** program:
 ***
 ```java
     main() {
-        println(“Hello, World”);
+        println("Hello, World");
     }
 ```
 
