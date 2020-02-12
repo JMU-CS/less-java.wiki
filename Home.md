@@ -2,9 +2,9 @@ Welcome to the Less-Java wiki!
 
 Current:
 * [[Tutorial]]
-* [[Charlie Updates]]
-* [[Jenna's Updates]]
-* [[Eric's Updates]]
 
 Archived:
+* [[Charlie Updates]] (maintained in Google Docs now)
+* [[Jenna's Updates]] (maintained in Google Docs now)
+* [[Eric's Updates]] (maintained in Google Docs now)
 * [[Zamua Updates]]
