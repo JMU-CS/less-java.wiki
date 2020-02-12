@@ -10,7 +10,7 @@ Here is a basic **hello world** program:
 ***
 ```java
     main() {
-        println("Hello, World");
+        println("Hello, World")
     }
 ```
 
@@ -60,6 +60,16 @@ Notice a few things in this code snippet that differ from Java:
     print("no newline")
 ```
 * Notice that printing to standard out is basically the same as Java, except the "System.out" is omitted in all cases for simplification
+
+
+### Data Types
+
+There are four native data types in LessJava.
+* integer
+* double
+* boolean
+* string
+
 
 ### Reading from standard in
 
